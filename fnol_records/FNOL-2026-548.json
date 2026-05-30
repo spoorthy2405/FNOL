@@ -1,0 +1,66 @@
+{
+  "acord_fnol_record": {
+    "claims_occurrence": {
+      "occurrence_date_time": "Today\nIncident Time: Around 2:00 PM\nIncident Location: I-94 westbound\nTotal Vehicles Involved: 4\n\nOur Fleet Vehicle:\n  Type: Kenworth T680\n  VIN: 1XKYD49X1MJ442891\n  Driver: John Smith\n  CDL: IL-1234567\n  Damage: Heavy front-end damage\n  Status: Towed\n  Other Notes: Diesel fuel leak",
+      "occurrence_location": {
+        "address_line": "I"
+      },
+      "occurrence_description": "Incident Date: Today\nIncident Time: Around 2:00 PM\nIncident Location: I-94 westbound\nTotal Vehicles Involved: 4\n\nOur Fleet Vehicle:\n  Type: Kenworth T680\n  VIN: 1XKYD49X1MJ442891\n  Driver: John Smith\n  CDL: IL-1234567\n  Damage: Heavy front-end damage\n  Status: Towed\n  Other Notes: Diesel fuel leak, hazmat response\n\nOther Involved Vehicles:\n1. Vehicle: 2018 Ford Explorer\n   Driver: Sarah Jenkins\n   DL: WI-7654321\n   Damage: Heavy rear-end damage\n   Status: Towed\n2. Vehicle: 2021 Toyota Camry\n   Driver: Michael Chang\n   DL: IL-9876543\n   Damage: Moderate front and rear damage\n   Status: Towed\n3. Vehicle: 2015 Honda Civic\n   Driver: Emily Davis\n   DL: MI-4567890\n   Damage: Minor rear bumper damage\n   Status: Drivable\n\nInjuries:\n  Injured Person: Sarah Jenkins (Ford Explorer driver)\n  Injury Description: Neck pain\n  Transported to Hospital: Yes, by ambulance as a precaution\n  Fatalities: No\n\nPolice & Witnesses:\n  Police Report Filed: Yes\n  Issuing Agency: State Police\n  Police Report Number: PR-994201\n  Witnesses: Yes\n  Witness Details: David Miller (Phone: 555-0199)\n  Witness Statement: Ford Explorer cut off the truck and slammed on brakes, causing the pileup.\n\nIncident Description (Driver's Account):\nOur driver, John, was traveling at the speed limit in the right lane. The Ford Explorer merged erratically from the center lane directly in front of him and suddenly slammed on its brakes. John hit his brakes immediately but couldn't stop in time, rear-ending the Explorer. The Camry behind us then rear-ended our truck, and the Civic behind the Camry lightly bumped into the Camry.",
+      "incident_type_code": "Collision"
+    },
+    "policy_info": {
+      "policy_status": "Active",
+      "coverage_exclusions": []
+    },
+    "vehicle_parties": [
+      {
+        "vehicle": {
+          "vin": "",
+          "make": "",
+          "model": "",
+          "year": "",
+          "unit_number": "",
+          "mileage": 0,
+          "telematics_equipped_ind": false,
+          "dash_cam_available_ind": false
+        },
+        "driver": {
+          "name": "",
+          "cdl_class_code": "",
+          "years_experience_count": 0,
+          "dot_score_number": 100.0
+        }
+      }
+    ],
+    "police_report_info": {
+      "report_number": "",
+      "agency_name": "",
+      "preliminary_fault_code": "",
+      "citations_issued_list": []
+    },
+    "weather_info": {
+      "temperature_number": 72,
+      "precipitation_code": "none",
+      "road_conditions_code": "dry"
+    },
+    "triage_assessment": {
+      "severity_grade_code": "CATASTROPHIC",
+      "vehicle_damage_score": 9,
+      "injury_score": 5,
+      "liability_score": 3,
+      "coverage_score": 10
+    },
+    "reserve_allocation": {
+      "vehicle_damage_amount": 250000,
+      "bodily_injury_amount": 30000,
+      "liability_defense_amount": 25000,
+      "cargo_amount": 0,
+      "total_amount": 305000
+    },
+    "routing_info": {
+      "handler_level_code": "Complex claims team + SIU + management",
+      "queue_name": "Standard Claims",
+      "priority_level": "High"
+    }
+  }
+}

@@ -24,12 +24,6 @@ sys.path.insert(0, PROJECT_ROOT)
 
 load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 
-# ──────────────────────────────────────────────────────────────
-# Arize Phoenix Tracing Integration
-# ──────────────────────────────────────────────────────────────
-from telemetry.arize_setup import init_arize_tracing
-
-init_arize_tracing(project_name="severity-triage-agent")
 
 
 from agents.severity_triage import severity_triage_agent

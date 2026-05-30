@@ -381,14 +381,18 @@ async def orchestrate_claim(incident_details: str, tool_context: ToolContext) ->
         span.set_attribute("user_id", user_id)
 
         # STEP 3: Collect External Data
-        external_data = await collect_incident_data(
-            vehicle_vins=vins,
-            driver_names=drivers,
-            incident_location=location,
-            incident_datetime=datetime_str,
-            police_report_number=police_rep,
-            tool_context=tool_context
-        )
+        import json
+        with tracer.start_as_current_span("Data Collector Agent") as dc_span:
+            dc_span.set_attribute("agent.name", "data_collector")
+            external_data = await collect_incident_data(
+                vehicle_vins=vins,
+                driver_names=drivers,
+                incident_location=location,
+                incident_datetime=datetime_str,
+                police_report_number=police_rep,
+                tool_context=tool_context
+            )
+            dc_span.set_attribute("agent.output", json.dumps(external_data))
         tool_context.state["incident_data"] = external_data
         
         # STEP 4: Classify & Triage
@@ -398,11 +402,18 @@ async def orchestrate_claim(incident_details: str, tool_context: ToolContext) ->
             "incident_location": location,
             "incident_datetime": datetime_str
         }
-        triage_results = await classify_and_triage(
-            incident_details=incident_details_dict,
-            external_data=external_data,
-            tool_context=tool_context
-        )
+        with tracer.start_as_current_span("Severity Triage Agent") as st_span:
+            triage_results = await classify_and_triage(
+                incident_details=incident_details_dict,
+                external_data=external_data,
+                tool_context=tool_context
+            )
+            
+            triage = triage_results.get("triage_results", triage_results)
+            severity_class = triage.get("severity_classification", {})
+            overall_severity = severity_class.get("overall_severity", "MINOR")
+            st_span.set_attribute("severity", overall_severity)
+
         tool_context.state["severity"] = triage_results
         
         # Track claims-specific triage attributes
@@ -417,13 +428,14 @@ async def orchestrate_claim(incident_details: str, tool_context: ToolContext) ->
         span.set_attribute("handler_assigned", handler_type)
 
         # STEP 5 & 6: Generate FNOL Report and Route to Handler
-        report = await generate_fnol_report(
-            incident_details=incident_details_dict,
-            external_data=external_data,
-            triage_results=triage_results,
-            user_profile=user_profile,
-            tool_context=tool_context
-        )
+        with tracer.start_as_current_span("Report Generator Agent") as rg_span:
+            report = await generate_fnol_report(
+                incident_details=incident_details_dict,
+                external_data=external_data,
+                triage_results=triage_results,
+                user_profile=user_profile,
+                tool_context=tool_context
+            )
         
         return report
 

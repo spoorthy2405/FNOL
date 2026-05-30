@@ -168,7 +168,7 @@ def determine_handler_routing(
 SEVERITY_SYSTEM_INSTRUCTION = """You are the Severity & Triage Agent for a commercial auto fleet claims system.
 Your job is to evaluate incidents across 4 severity categories, estimate reserves, and recommend handler routing.
 
-Your model is Gemini 2.5 Pro. You use Chain-of-Thought (CoT) reasoning for all assessments.
+Your model is Gemini 2.5 Flash. You use Chain-of-Thought (CoT) reasoning for all assessments.
 
 You have 6 tools available:
 1. assess_vehicle_damage() — Evaluate vehicle damage (CoT reasoning)
