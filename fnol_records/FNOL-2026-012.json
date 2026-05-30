@@ -1,0 +1,66 @@
+{
+  "acord_fnol_record": {
+    "claims_occurrence": {
+      "occurrence_date_time": "8:00 PM on 15-05-2025\n    - Vehicle VIN: 1FUJU6DR3CL8K1234\n    - Driver Name: James Rodriguez\n    - Injuries: Other driver reported neck injuries\n    - Police Report Number: SEA-9912\n    - Tow Required: Yes\n    - Vehicle Drivable: No",
+      "occurrence_location": {
+        "address_line": "Seattle, WA"
+      },
+      "occurrence_description": "Incident Details:\n    - Incident Type: Major accident, tractor-trailer jackknifed with hazardous material spill\n    - Location: Seattle, WA\n    - Date and Time: 8:00 PM on 15-05-2025\n    - Vehicle VIN: 1FUJU6DR3CL8K1234\n    - Driver Name: James Rodriguez\n    - Injuries: Other driver reported neck injuries\n    - Police Report Number: SEA-9912\n    - Tow Required: Yes\n    - Vehicle Drivable: No\n    ",
+      "incident_type_code": "Collision"
+    },
+    "policy_info": {
+      "policy_status": "Active",
+      "coverage_exclusions": []
+    },
+    "vehicle_parties": [
+      {
+        "vehicle": {
+          "vin": "",
+          "make": "",
+          "model": "",
+          "year": "",
+          "unit_number": "",
+          "mileage": 0,
+          "telematics_equipped_ind": false,
+          "dash_cam_available_ind": false
+        },
+        "driver": {
+          "name": "",
+          "cdl_class_code": "",
+          "years_experience_count": 0,
+          "dot_score_number": 100.0
+        }
+      }
+    ],
+    "police_report_info": {
+      "report_number": "",
+      "agency_name": "",
+      "preliminary_fault_code": "",
+      "citations_issued_list": []
+    },
+    "weather_info": {
+      "temperature_number": 72,
+      "precipitation_code": "none",
+      "road_conditions_code": "dry"
+    },
+    "triage_assessment": {
+      "severity_grade_code": "MINOR",
+      "vehicle_damage_score": 0,
+      "injury_score": 0,
+      "liability_score": 0,
+      "coverage_score": 0
+    },
+    "reserve_allocation": {
+      "vehicle_damage_amount": 0.0,
+      "bodily_injury_amount": 0.0,
+      "liability_defense_amount": 0.0,
+      "cargo_amount": 0.0,
+      "total_amount": 0.0
+    },
+    "routing_info": {
+      "handler_level_code": "JUNIOR",
+      "queue_name": "Standard Claims",
+      "priority_level": "STANDARD"
+    }
+  }
+}

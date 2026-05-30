@@ -1,0 +1,28 @@
+{
+    "name": "fnol_report_generator",
+    "description": "Generates formatted FNOL reports in Markdown and JSON from incident data and triage results. Adapts verbosity based on adjuster experience level.",
+    "url": "http://localhost:8004",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false
+    },
+    "skills": [
+        {
+            "id": "fnol-report-markdown",
+            "name": "FNOL Report Generation (Markdown)",
+            "description": "Generates a formatted Markdown FNOL report with severity badges, tables, and follow-up actions.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        },
+        {
+            "id": "fnol-report-json",
+            "name": "FNOL Report Generation (JSON)",
+            "description": "Generates a structured JSON FNOL record using ACORD-like field naming.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        }
+    ],
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"]
+}

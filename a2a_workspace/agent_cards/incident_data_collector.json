@@ -1,0 +1,21 @@
+{
+    "name": "incident_data_collector",
+    "description": "Collects vehicle, driver, police, and weather data for auto fleet FNOL claims using ReAct tool calling.",
+    "url": "http://localhost:8002",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false
+    },
+    "skills": [
+        {
+            "id": "incident-data-collection",
+            "name": "Incident External Data Collection",
+            "description": "Gathers VIN decode, driver CDL/DOT history, police report, and weather conditions at incident time/location.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        }
+    ],
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"]
+}

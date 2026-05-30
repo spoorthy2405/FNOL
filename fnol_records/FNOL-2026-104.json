@@ -1,0 +1,66 @@
+{
+  "acord_fnol_record": {
+    "claims_occurrence": {
+      "occurrence_date_time": "May 29th",
+      "occurrence_location": {
+        "address_line": ""
+      },
+      "occurrence_description": "\nIncident Overview:\n* Date & Time: May 29th, 3:30 PM\n* Location: 4100 Industrial Parkway, Seattle, WA\n* Description: A Ford Transit 250 van (Unit #3041) backed into a concrete pillar in a parking lot at the depot, resulting in minor bumper damage.\n\nVehicle Information:\n* Vehicle: Ford Transit 250 van\n* VIN: 1FTFW1ET5DFC10235\n* Unit Number: #3041\n* Damage: Minor bumper damage\n* Condition: Drivable\n\nDriver Information:\n* Name: John Doe\n* License Number: DL-9921345\n\nOther Details:\n* Injuries: None reported\n* Police Report: No police involvement\n* Witnesses: 3 witnesses reported\n* Investigation: Under investigation\n",
+      "incident_type_code": "Collision"
+    },
+    "policy_info": {
+      "policy_status": "Active",
+      "coverage_exclusions": []
+    },
+    "vehicle_parties": [
+      {
+        "vehicle": {
+          "vin": "",
+          "make": "Ford",
+          "model": "Transit 250",
+          "year": 2022,
+          "unit_number": "FV-0892",
+          "mileage": 34120,
+          "telematics_equipped_ind": true,
+          "dash_cam_available_ind": false
+        },
+        "driver": {
+          "name": "",
+          "cdl_class_code": "Class A",
+          "years_experience_count": 12,
+          "dot_score_number": 98.5
+        }
+      }
+    ],
+    "police_report_info": {
+      "report_number": "",
+      "agency_name": "Unknown",
+      "preliminary_fault_code": "Investigation ongoing",
+      "citations_issued_list": []
+    },
+    "weather_info": {
+      "temperature_number": 72,
+      "precipitation_code": "none",
+      "road_conditions_code": "dry"
+    },
+    "triage_assessment": {
+      "severity_grade_code": "MINOR",
+      "vehicle_damage_score": 2,
+      "injury_score": 1,
+      "liability_score": 10,
+      "coverage_score": 10
+    },
+    "reserve_allocation": {
+      "vehicle_damage_amount": 1500,
+      "bodily_injury_amount": 0,
+      "liability_defense_amount": 0,
+      "cargo_amount": 0,
+      "total_amount": 1500
+    },
+    "routing_info": {
+      "handler_level_code": "Auto-adjudicate or desk adjuster",
+      "queue_name": "Standard Claims",
+      "priority_level": "Low"
+    }
+  }
+}

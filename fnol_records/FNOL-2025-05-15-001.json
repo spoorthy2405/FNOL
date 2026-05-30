@@ -1,0 +1,186 @@
+{
+  "header": {
+    "title": "First Notice of Loss Report",
+    "fnol_number": "FNOL-2025-05-15-001",
+    "filed_by": "Automated System",
+    "date": "2025-05-15",
+    "severity_badge": "🚨 CATASTROPHIC",
+    "total_reserve": "$620,000",
+    "handler": "Environmental & Complex Claims"
+  },
+  "incident_summary": "On 2025-05-15 at 8:00 AM in Seattle, WA, a tractor-trailer (2021 Freightliner Cascadia, FT-9912, VIN 1FUJHHDR8CLBK1234) operated by James Rodriguez of Trans-Continental Logistics was involved in a jackknife incident. The incident resulted in a hazardous material spill and rendered the vehicle non-drivable. The police report, SEA-9912, assigned 100% fault to the fleet driver for an improper lane change, and another driver reported neck injuries.",
+  "vehicles_involved": [
+    {
+      "#": 1,
+      "vehicle": "2021 Freightliner Cascadia (FT-9912, VIN 1FUJHHDR8CLBK1234)",
+      "role": "At-Fault",
+      "damage": "Heavy (Jackknifed, Hazmat Spill)",
+      "drivable": "No",
+      "towed": "Yes"
+    },
+    {
+      "#": 2,
+      "vehicle": "Other Vehicle (Unknown)",
+      "role": "Third Party",
+      "damage": "Unknown",
+      "drivable": "Unknown",
+      "towed": "Unknown"
+    }
+  ],
+  "injuries": [
+    "Other driver: Reported neck injuries."
+  ],
+  "police_report": {
+    "agency": "Seattle Police Department",
+    "report_number": "SEA-9912",
+    "key_findings": "Fleet driver (James Rodriguez) cited for improper lane change (RCW 46.61.140). Fault explicitly assigned to the fleet driver. Officer Miller responded. A diagram is available."
+  },
+  "severity_classification": {
+    "vehicle_damage_score": {
+      "score": "8.5/10",
+      "tier": "Heavy",
+      "reasoning": "The incident involved a jackknifed tractor-trailer, indicating severe structural damage to both the tractor and trailer. The vehicle was rendered non-drivable, confirming extensive damage. A critical factor is the hazardous material spill, which significantly increases the complexity and cost of the claim due to environmental remediation, specialized cleanup, and potential cargo loss, elevating the overall damage severity and cost."
+    },
+    "injury_score": {
+      "score": "4.0/10",
+      "tier": "Moderate",
+      "reasoning": "A reported neck injury, even without immediate EMS transport or hospitalization, can signify a moderate injury. Neck injuries often require extensive evaluation, physical therapy, and potentially long-term care, leading to higher bodily injury costs. The absence of more severe indicators like hospitalization or fatality keeps the score in the moderate range, but the potential for ongoing issues is significant."
+    },
+    "liability_score": {
+      "score": "9.5/10",
+      "tier": "Clear Fault, High Litigation Risk",
+      "reasoning": "The police report clearly assigns fault to the fleet driver due to an improper lane change and issued a citation. This establishes clear liability against our insured. The incident involving a jackknifed tractor-trailer and a hazardous material spill significantly elevates the potential for large damages, increasing the litigation risk to high, as the other parties will likely seek full compensation."
+    },
+    "coverage_score": {
+      "score": "9.5/10",
+      "tier": "Active and Applicable",
+      "reasoning": "All primary coverage conditions are met: the policy is active, the vehicle is on policy, and the driver is authorized. Importantly, the policy includes Commercial Auto Liability, Physical Damage - Collision, Cargo Coverage, and Environmental Liability, all of which are directly applicable to a jackknife incident involving a hazardous material spill. This ensures comprehensive coverage for the damages and liabilities arising from this complex incident, indicating very strong coverage applicability."
+    }
+  },
+  "reserve_estimate": {
+    "total_reserve": "$620,000",
+    "components": [
+      {
+        "component": "Vehicle Damage Reserve",
+        "amount": "$250,000",
+        "explanation": "This reserve covers the estimated costs for repairing or replacing the jackknifed tractor-trailer, which sustained heavy structural damage and is non-drivable."
+      },
+      {
+        "component": "Bodily Injury Reserve",
+        "amount": "$45,000",
+        "explanation": "This amount is reserved for the reported neck injury of the other driver, accounting for potential medical evaluations, physical therapy, and ongoing treatment costs."
+      },
+      {
+        "component": "Liability Defense Reserve",
+        "amount": "$75,000",
+        "explanation": "Due to clear fault and high litigation risk, this reserve covers legal fees, court costs, and other expenses associated with defending against potential lawsuits."
+      },
+      {
+        "component": "Cargo Damage Reserve",
+        "amount": "$100,000",
+        "explanation": "This reserve is for the loss and cleanup of the hazardous materials cargo, including specialized handling, disposal, and potential decontamination of affected goods."
+      },
+      {
+        "component": "Other Costs Reserve",
+        "amount": "$150,000",
+        "explanation": "This component covers extensive environmental remediation efforts, specialized towing and storage of the hazmat-laden vehicle, potential regulatory fines, and other unforeseen expenses related to the hazardous material spill."
+      }
+    ]
+  },
+  "handler_routing": {
+    "assigned_team": "Environmental & Complex Claims",
+    "priority": "URGENT"
+  },
+  "follow_up_actions": [
+    {
+      "priority": "URGENT",
+      "due_date": "Immediate",
+      "assigned_to": "Lead Adjuster / Manager",
+      "reason": "Due to the catastrophic severity, high total reserve ($620,000), hazardous material spill, and high litigation risk, management must be immediately informed for oversight and resource allocation."
+    },
+    {
+      "priority": "URGENT",
+      "due_date": "Immediate",
+      "assigned_to": "Environmental & Complex Claims Team",
+      "reason": "A hazardous material spill requires immediate activation of specialized teams for containment, cleanup, and environmental impact mitigation."
+    },
+    {
+      "priority": "URGENT",
+      "due_date": "1 business day",
+      "assigned_to": "Environmental & Complex Claims Team",
+      "reason": "Review all local, state, and federal regulations pertaining to hazardous material spills and commercial vehicle incidents to ensure full compliance and avoid penalties."
+    },
+    {
+      "priority": "URGENT",
+      "due_date": "1 business day",
+      "assigned_to": "Bodily Injury Adjuster",
+      "reason": "An injured third party (neck injury) requires immediate contact to establish communication, confirm injury status, and initiate the claims process."
+    },
+    {
+      "priority": "HIGH",
+      "due_date": "2 business days",
+      "assigned_to": "Environmental & Complex Claims Team",
+      "reason": "Clear fault (100% fleet driver) and high litigation risk, combined with a hazardous material spill, necessitate early engagement of legal counsel to manage potential lawsuits."
+    },
+    {
+      "priority": "HIGH",
+      "due_date": "3 business days",
+      "assigned_to": "Property Damage Adjuster",
+      "reason": "The jackknifed tractor-trailer and hazmat spill suggest extensive vehicle damage, requiring an independent assessment to verify repair costs and scope of environmental cleanup."
+    },
+    {
+      "priority": "HIGH",
+      "due_date": "2 business days",
+      "assigned_to": "Adjuster & Supervisor",
+      "reason": "Mandated for catastrophic claims with high financial exposure and complex issues to ensure proper strategy and resource allocation."
+    },
+    {
+      "priority": "STANDARD",
+      "due_date": "5 business days",
+      "assigned_to": "Subrogation Specialist",
+      "reason": "Although fleet driver is at fault, any potential avenues for recovery (e.g., equipment malfunction, road conditions) should be explored by a subrogation specialist."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "FNOL (First Notice of Loss)",
+      "definition": "The initial report made to an insurance company following a loss, damage, or injury."
+    },
+    {
+      "term": "Reserve",
+      "definition": "An amount of money set aside by an insurance company to pay for future claims."
+    },
+    {
+      "term": "Property Damage (PD)",
+      "definition": "Covers damage to another person's property, in this case, the other vehicle and environmental cleanup costs."
+    },
+    {
+      "term": "Bodily Injury (BI)",
+      "definition": "Covers medical expenses, lost wages, and pain and suffering for injuries caused to others."
+    },
+    {
+      "term": "Liability",
+      "definition": "Legal responsibility for causing harm or damage to another person or their property."
+    },
+    {
+      "term": "Subrogation",
+      "definition": "The right for an insurer to pursue a third party that caused an insurance loss to the insured.""
+    },
+    {
+      "term": "Hazardous Material Spill (Hazmat)",
+      "definition": "The release of a substance that can pose a risk to health, safety, or the environment, often requiring specialized cleanup and regulatory compliance."
+    },
+    {
+      "term": "Jackknifed Tractor-Trailer",
+      "definition": "An incident where a tractor-trailer folds in on itself, causing significant damage and loss of control."
+    }
+  ],
+  "adjuster_notes": [
+    "Pro-tips for handling this CATASTROPHIC claim:",
+    "Prioritize Hazmat Response: The hazardous material spill is the most critical immediate concern. Ensure the crisis response team and environmental claims specialists are fully engaged to mitigate environmental damage and regulatory exposure.",
+    "Early Legal Engagement: With clear fault and a hazmat spill, litigation risk is extremely high. Get defense counsel involved immediately to guide all actions and protect the company's interests.",
+    "Thorough Documentation: Document every step meticulously, especially related to the hazmat cleanup, third-party injuries, and all communications. This will be crucial for potential litigation and regulatory reporting.",
+    "Communicate with Account Management: The severity and cost of this claim warrant keeping the client's account manager fully informed due to the significant impact on their business and potential for reputational damage.",
+    "Manage Expectations: Given the complexity and high reserves, manage expectations internally and with the insured regarding the timeline and potential outcomes of the claim."
+  ]
+}

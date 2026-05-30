@@ -1,0 +1,94 @@
+{
+    "fnol_number": "FNOL-2023-10-27-001",
+    "filed_by": "System",
+    "date_filed": "2023-10-27",
+    "incident_id": "INC-20231027-001",
+    "incident_type": "Jackknife collision with hazardous material spill",
+    "incident_datetime": "2023-10-27T08:00:00",
+    "incident_location": {"city": "Seattle", "state": "WA"},
+    "vehicles_involved": [
+        {
+            "vehicle_id": "1",
+            "vin": "1FUJHHDR8CLBK1234",
+            "role": "Fleet Vehicle",
+            "driver_name": "James Rodriguez",
+            "damage_description": "Implied significant due to jackknife and hazmat spill",
+            "drivable": "No",
+            "tow_required": "Yes"
+        }
+    ],
+    "injuries": [
+        {
+            "party": "Other driver",
+            "injury_type": "Neck injuries",
+            "severity": "Moderate"
+        }
+    ],
+    "police_report": {
+        "report_number": "SEA-9912",
+        "agency": "Seattle Police Department"
+    },
+    "weather_conditions": {},
+    "severity_classification": {
+        "overall_severity": "MAJOR",
+        "overall_score": 6.75,
+        "category_scores": [
+            {"category": "Vehicle Damage", "score": 7},
+            {"category": "Injury", "score": 5},
+            {"category": "Liability", "score": 8}
+        ]
+    },
+    "reserve_estimate": {
+        "total_estimated_reserve": 350000
+    },
+    "handler_routing": {
+        "recommended_handler_level": "COMPLEX_UNIT",
+        "priority": "HIGH",
+        "assigned_team": "Environmental Claims Team"
+    },
+    "follow_up_actions": [
+        {
+            "action": "Contact all injured parties",
+            "priority": "URGENT",
+            "assigned_to": "Complex Claims Handler",
+            "due_date_relative": "1 business day",
+            "reason": "Expedite injury assessment and communication due to MAJOR severity."
+        },
+        {
+            "action": "Engage defense counsel",
+            "priority": "HIGH",
+            "assigned_to": "Legal Department / Complex Claims Handler",
+            "due_date_relative": "2 business days",
+            "reason": "High liability risk due to jackknife collision and hazardous material spill."
+        },
+        {
+            "action": "Schedule independent environmental assessment for hazardous material spill",
+            "priority": "URGENT",
+            "assigned_to": "Environmental Claims Team",
+            "due_date_relative": "1 business day",
+            "reason": "Critical to assess and mitigate environmental impact of hazmat spill."
+        },
+        {
+            "action": "Arrange for specialized heavy-duty towing and recovery",
+            "priority": "HIGH",
+            "assigned_to": "Claims Logistics",
+            "due_date_relative": "1 business day",
+            "reason": "Vehicle is not drivable and a jackknife collision with hazmat requires specialized recovery."
+        },
+        {
+            "action": "Supervisor review meeting",
+            "priority": "HIGH",
+            "assigned_to": "Complex Claims Supervisor",
+            "due_date_relative": "2 business days",
+            "reason": "Incident classified as MAJOR with high financial and environmental impact."
+        },
+        {
+            "action": "Subrogation investigation initiation",
+            "priority": "STANDARD",
+            "assigned_to": "Subrogation Unit",
+            "due_date_relative": "5 business days",
+            "reason": "Potential for recovery from at-fault parties."
+        }
+    ],
+    "status": "OPEN"
+}

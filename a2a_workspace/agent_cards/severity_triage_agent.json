@@ -1,0 +1,35 @@
+{
+    "name": "severity_triage_agent",
+    "description": "Classifies severity across 4 categories (vehicle damage, injury, liability, coverage), estimates reserves, and determines handler routing using Chain-of-Thought reasoning.",
+    "url": "http://localhost:8003",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false
+    },
+    "skills": [
+        {
+            "id": "severity-classification",
+            "name": "Incident Severity Classification",
+            "description": "Evaluates incidents across 4 weighted categories using CoT reasoning. Classifies as MINOR/MODERATE/MAJOR/CATASTROPHIC.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        },
+        {
+            "id": "reserve-estimation",
+            "name": "Claims Reserve Estimation",
+            "description": "Estimates initial reserves with breakdown by component using CoT reasoning.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        },
+        {
+            "id": "handler-routing",
+            "name": "Claims Handler Routing",
+            "description": "Determines appropriate claims handler assignment based on severity and escalation triggers.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        }
+    ],
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"]
+}

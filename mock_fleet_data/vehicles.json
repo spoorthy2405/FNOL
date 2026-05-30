@@ -1,0 +1,26 @@
+{
+    "1FUJHHDR8CLBK1234": {
+        "vin": "1FUJHHDR8CLBK1234",
+        "year": 2021,
+        "make": "Freightliner",
+        "model": "Cascadia",
+        "type": "Tractor-Trailer",
+        "fleet_unit": "FT-9912",
+        "fleet_account": "Trans-Continental Logistics",
+        "weight_class": "Class 8",
+        "last_maintenance": "2026-03-15",
+        "recall_status": "NONE"
+    },
+    "1GNDT13V062123456": {
+        "vin": "1GNDT13V062123456",
+        "year": 2023,
+        "make": "Ford",
+        "model": "Transit 250",
+        "type": "Cargo Van",
+        "fleet_unit": "FV-0892",
+        "fleet_account": "Rapid Delivery Services",
+        "weight_class": "Class 2",
+        "last_maintenance": "2026-04-01",
+        "recall_status": "OPEN: REAR_DOOR_LATCH"
+    }
+}

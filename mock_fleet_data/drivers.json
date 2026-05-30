@@ -1,0 +1,20 @@
+{
+    "James Rodriguez": {
+        "driver_name": "James Rodriguez",
+        "cdl_class": "Class A",
+        "cdl_expiry": "2027-11-20",
+        "years_experience": 12,
+        "prior_incidents_3yr": 0,
+        "hos_compliant": true,
+        "dot_compliance_score": 98.5
+    },
+    "Maria Santos": {
+        "driver_name": "Maria Santos",
+        "cdl_class": "Class C",
+        "cdl_expiry": "2028-05-14",
+        "years_experience": 4,
+        "prior_incidents_3yr": 1,
+        "hos_compliant": true,
+        "dot_compliance_score": 92.0
+    }
+}

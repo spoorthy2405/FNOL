@@ -1,0 +1,45 @@
+"""
+Data Collector Agent — A2A Microservice Server (Port 8001).
+
+This server wraps the Data Collector agent brain (agents/data_collector.py)
+and exposes it as an A2A-compliant service using ADK's to_a2a() utility.
+
+The Orchestrator connects to this server via RemoteA2aAgent, which:
+  - Reads the agent card at http://localhost:8001/.well-known/agent.json
+  - Sends messages via A2A JSON-RPC protocol
+  - Receives structured responses automatically
+
+Start with: python data_collector_agent/main.py
+"""
+
+import os
+import sys
+import uvicorn
+from google.adk.a2a.utils.agent_to_a2a import to_a2a
+from dotenv import load_dotenv
+
+# Add project root to path
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, PROJECT_ROOT)
+
+load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+
+# ──────────────────────────────────────────────────────────────
+# Arize Phoenix Tracing Integration
+# ──────────────────────────────────────────────────────────────
+from telemetry.arize_setup import init_arize_tracing
+
+init_arize_tracing(project_name="data-collector-agent")
+
+
+from agents.data_collector import data_collector_agent
+
+# Convert agent to A2A app — automatically serves agent card and handles JSON-RPC
+app = to_a2a(data_collector_agent, port=8001)
+
+def main():
+    uvicorn.run(app, host="0.0.0.0", port=8001)
+
+if __name__ == "__main__":
+    main()
+

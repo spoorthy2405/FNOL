@@ -1,0 +1,18 @@
+{
+    "SEA-9912": {
+        "report_number": "SEA-9912",
+        "agency": "Seattle Police Department",
+        "responding_officer": "Officer Miller",
+        "fault": "Fleet driver (Trans-Continental Logistics) cited for improper lane change",
+        "citations": ["RCW 46.61.140 - Lane Change Violation"],
+        "diagram_available": true
+    },
+    "PD-2026-08834": {
+        "report_number": "PD-2026-08834",
+        "agency": "State Highway Patrol",
+        "responding_officer": "Sgt. Williams",
+        "fault": "Third party failed to yield",
+        "citations": ["Fail to Yield"],
+        "diagram_available": false
+    }
+}

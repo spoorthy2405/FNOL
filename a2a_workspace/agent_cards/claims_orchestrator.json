@@ -1,0 +1,21 @@
+{
+    "name": "claims_orchestrator",
+    "description": "Commercial auto fleet claims FNOL intake and triage assistant. Guides adjusters through incident reporting, coordinates data collection, severity assessment, and report generation.",
+    "url": "http://localhost:8000",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": false
+    },
+    "skills": [
+        {
+            "id": "fnol-intake",
+            "name": "Fleet Claims FNOL Intake",
+            "description": "Conversational FNOL intake for commercial auto fleet incidents. Profiles adjuster experience, collects incident details, runs severity triage, and generates formatted reports.",
+            "inputModes": ["text"],
+            "outputModes": ["text"]
+        }
+    ],
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"]
+}

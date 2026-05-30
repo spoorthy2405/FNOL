@@ -1,0 +1,141 @@
+{
+  "fnol_number": "FNOL-2024-05-15-0001",
+  "filed_by": "FNOL Report Generator (Senior Adjuster)",
+  "date_filed": "2024-05-15",
+  "incident_id": "INC-2024-05-15-0001",
+  "incident_type": "Jackknifed tractor-trailer with hazardous material spill",
+  "incident_datetime": "2024-05-15T08:00:00",
+  "incident_location": {
+    "city": "Seattle",
+    "state": "WA"
+  },
+  "vehicles_involved": [
+    {
+      "vehicle_id": "1",
+      "vin": "1FUJHHDR8CLBK1234",
+      "make": "Freightliner",
+      "model": "Cascadia",
+      "year": 2021,
+      "type": "Tractor-Trailer",
+      "fleet_account": "Trans-Continental Logistics",
+      "fleet_unit": "FT-9912",
+      "damage": "Significant",
+      "drivable": false,
+      "towed_required": true
+    },
+    {
+      "vehicle_id": "2",
+      "role": "Third Party",
+      "injuries_reported": "Neck injuries"
+    }
+  ],
+  "injuries": [
+    {
+      "party": "Other driver",
+      "type": "Neck injuries",
+      "severity": "Moderate"
+    }
+  ],
+  "police_report": {
+    "report_number": "SEA-9912",
+    "agency": "Seattle Police Department",
+    "responding_officer": "Officer Miller",
+    "fault": "Fleet driver (Trans-Continental Logistics) cited for improper lane change",
+    "citations": ["RCW 46.61.140 - Lane Change Violation"],
+    "diagram_available": true
+  },
+  "weather_conditions": {
+    "condition": "clear",
+    "road_surface": "dry",
+    "temperature_f": 72,
+    "visibility": "good",
+    "wind_speed_mph": 5,
+    "contributing_factor": false
+  },
+  "severity_classification": {
+    "overall_severity": "CATASTROPHIC",
+    "overall_score": 7.475,
+    "category_scores": {
+      "damage_score": 8.5,
+      "injury_score": 4.0,
+      "liability_score": 9.0,
+      "coverage_score": 9.5
+    },
+    "override_applied": true,
+    "override_reason": "Hazardous material spill detected, which is a key indicator for CATASTROPHIC severity, despite the weighted score falling into the high end of MAJOR."
+  },
+  "reserve_estimate": {
+    "vehicle_damage_reserve": "$175,000",
+    "bodily_injury_reserve": "$30,000",
+    "liability_defense_reserve": "$75,000",
+    "cargo_damage_reserve": "$0",
+    "other_costs_reserve": "$100,000",
+    "total_reserve": "$380,000"
+  },
+  "handler_routing": {
+    "handler_level": "COMPLEX_UNIT",
+    "priority": "URGENT",
+    "supervisor_review": true,
+    "account_manager_notify": true,
+    "assigned_team": "Environmental & Large Loss Claims"
+  },
+  "follow_up_actions": [
+    {
+      "action": "Management notification",
+      "priority": "URGENT",
+      "assigned_to": "Handler's Supervisor",
+      "due_date_relative": "Immediate",
+      "reason": "CATASTROPHIC incident with high financial and reputational risk"
+    },
+    {
+      "action": "Engage crisis response team",
+      "priority": "URGENT",
+      "assigned_to": "Claims Management",
+      "due_date_relative": "Immediate",
+      "reason": "Hazardous material spill requires specialized and immediate handling"
+    },
+    {
+      "action": "Regulatory compliance review",
+      "priority": "URGENT",
+      "assigned_to": "Environmental & Large Loss Claims Team",
+      "due_date_relative": "1 business day",
+      "reason": "Hazardous material spill necessitates adherence to strict environmental regulations"
+    },
+    {
+      "action": "Contact all injured parties",
+      "priority": "URGENT",
+      "assigned_to": "Environmental & Large Loss Claims Team",
+      "due_date_relative": "1 business day",
+      "reason": "Prompt contact with injured parties is critical for CATASTROPHIC claims to manage potential litigation"
+    },
+    {
+      "action": "Engage defense counsel",
+      "priority": "URGENT",
+      "assigned_to": "Environmental & Large Loss Claims Team",
+      "due_date_relative": "1 business day",
+      "reason": "Clear fault and hazardous material spill escalate litigation risk significantly"
+    },
+    {
+      "action": "Supervisor review meeting",
+      "priority": "URGENT",
+      "assigned_to": "Handler's Supervisor, Claims Management",
+      "due_date_relative": "1 business day",
+      "reason": "High severity and complexity require immediate management oversight"
+    },
+    {
+      "action": "Independent medical exam scheduling",
+      "priority": "HIGH",
+      "assigned_to": "Environmental & Large Loss Claims Team",
+      "due_date_relative": "2 business days",
+      "reason": "Expedited medical assessment for reported injuries in a CATASTROPHIC claim"
+    },
+    {
+      "action": "Subrogation investigation",
+    "priority": "HIGH",
+    "assigned_to": "Environmental & Large Loss Claims Team",
+    "due_date_relative": "3 business days",
+    "reason": "Investigate potential recovery opportunities due to high total reserve"
+    }
+  ],
+  "status": "OPEN"
+}

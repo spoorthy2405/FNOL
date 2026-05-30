@@ -1,0 +1,121 @@
+
+{
+  "fnol_number": "FNOL-20231027-001",
+  "filed_by": "FNOL Report Generator",
+  "date_filed": "2023-10-27",
+  "incident_id": "INC-20231027-001",
+  "incident_type": "Jackknifed tractor-trailer with hazardous material spill",
+  "incident_datetime": "2023-10-27T08:00:00",
+  "incident_location": {
+    "city": "Seattle",
+    "state": "WA",
+    "description": "on a highway"
+  },
+  "vehicles_involved": [
+    {
+      "vehicle_id": "1FUJHHDR8CLBK1234",
+      "year_make_model": "2023 Freightliner Cascadia",
+      "role": "Fleet Vehicle",
+      "driver": "James Rodriguez",
+      "damage_description": "Completely undrivable due to jackknife and hazardous material spill",
+      "drivable": false,
+      "tow_required": true,
+      "driver_info": {
+        "cdl_class": "A",
+        "years_experience": 5,
+        "prior_incidents_3_years": 0
+      }
+    },
+    {
+      "role": "Third Party",
+      "injuries_reported": "Neck injuries"
+    }
+  ],
+  "injuries": [
+    {
+      "party": "Other Driver",
+      "type": "Neck injuries",
+      "severity": "Unknown"
+    }
+  ],
+  "police_report": {
+    "report_number": "SEA-9912",
+    "agency": "Seattle Police"
+  },
+  "weather_conditions": {
+    "description": "Rain, wet road, reduced visibility, 18 mph wind",
+    "contributing_factor": true
+  },
+  "severity_classification": {
+    "overall_severity": "CATASTROPHIC"
+  },
+  "reserve_estimate": {
+    "total_reserve": 575000
+  },
+  "handler_routing": {
+    "unit": "COMPLEX_UNIT",
+    "priority": "URGENT",
+    "team": "Major Loss Hazmat Team",
+    "review": "Supervisor Review",
+    "notification": "Account Manager Notification"
+  },
+  "follow_up_actions": [
+    {
+      "action": "Notify management immediately regarding CATASTROPHIC incident and hazmat spill.",
+      "priority": "URGENT",
+      "assigned_to": "FNOL Generator/Claims Manager",
+      "due_date_relative": "immediate",
+      "reason": "High-severity incident requires immediate executive awareness and resource allocation."
+    },
+    {
+      "action": "Engage crisis response team for hazmat containment and environmental remediation.",
+      "priority": "URGENT",
+      "assigned_to": "Major Loss Hazmat Team",
+      "due_date_relative": "immediate",
+      "reason": "Hazardous material spill requires specialized and rapid response to mitigate further damage and regulatory fines."
+    },
+    {
+      "action": "Conduct regulatory compliance review for hazmat transport and spill protocols.",
+      "priority": "URGENT",
+      "assigned_to": "Legal/Compliance Team",
+      "due_date_relative": "1 business day",
+      "reason": "Ensure adherence to all local, state, and federal hazardous material regulations to prevent penalties."
+    },
+    {
+      "action": "Contact all injured parties and ensure immediate medical attention and support.",
+      "priority": "URGENT",
+      "assigned_to": "Major Loss Hazmat Team/Claims Adjuster",
+      "due_date_relative": "1 business day",
+      "reason": "Prioritize welfare of injured parties and manage potential bodily injury claims promptly."
+    },
+    {
+      "action": "Engage defense counsel to prepare for potential litigation due to severe injury and hazmat spill.",
+      "priority": "HIGH",
+      "assigned_to": "Legal Team",
+      "due_date_relative": "2 business days",
+      "reason": "Proactive legal defense is crucial for CATASTROPHIC incidents with high liability exposure."
+    },
+    {
+      "action": "Schedule an independent medical examination for the injured driver.",
+      "priority": "HIGH",
+      "assigned_to": "Claims Adjuster",
+      "due_date_relative": "5 business days",
+      "reason": "Verify extent of injuries and inform reserve setting and settlement negotiations."
+    },
+    {
+      "action": "Schedule supervisor review meeting to discuss incident progress and strategy.",
+      "priority": "HIGH",
+      "assigned_to": "Supervisor",
+      "due_date_relative": "2 business days",
+      "reason": "Ensure proper oversight and strategic direction for a complex and high-cost claim."
+    },
+    {
+      "action": "Initiate subrogation investigation to recover costs from at-fault parties if applicable.",
+      "priority": "STANDARD",
+      "assigned_to": "Subrogation Specialist",
+      "due_date_relative": "5 business days",
+      "reason": "Explore options to recoup financial losses from responsible third parties."
+    }
+  ],
+  "status": "OPEN"
+}

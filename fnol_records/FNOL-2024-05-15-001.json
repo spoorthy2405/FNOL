@@ -1,0 +1,149 @@
+
+{
+  "fnol_report": {
+    "header": {
+      "title": "FNOL Report",
+      "fnol_number": "FNOL-2024-05-15-001",
+      "filed_by": "System Generated",
+      "date": "May 15, 2024",
+      "severity_badge": "🚨 CATASTROPHIC",
+      "total_reserve": 690000,
+      "handler": "Complex Claims / Environmental Unit"
+    },
+    "incident_summary": "On May 15, 2024, fleet driver James Rodriguez, operating a tractor-trailer (VIN: 1FUJHIDR8CL8K1234), was involved in a major incident in Seattle, WA. The vehicle jackknifed on the highway, resulting in the truck being completely undrivable and a hazardous material spill. The Seattle Police Department responded, issuing report SEA-9912 and citing the fleet driver for improper lane change, indicating 100% fault. The other driver involved reported neck injuries. This incident is classified as catastrophic due to the severe vehicle damage, hazmat spill, and high liability exposure.",
+    "vehicles_involved": [
+      {
+        "number": 1,
+        "vehicle": "1FUJHIDR8CL8K1234 (Tractor-Trailer)",
+        "role": "At-Fault",
+        "damage": "Total Loss / Undrivable",
+        "drivable": "No",
+        "towed": "Yes"
+      },
+      {
+        "number": 2,
+        "vehicle": "Other Vehicle (Unknown)",
+        "role": "Third-Party",
+        "damage": "Unknown (Involved in collision)",
+        "drivable": "Unknown",
+        "towed": "Unknown"
+      }
+    ],
+    "injuries": [
+      {
+        "party": "Other Driver",
+        "injury_details": "Reported neck injury"
+      }
+    ],
+    "police_report": {
+      "agency": "Seattle Police Department",
+      "report_number": "SEA-9912",
+      "key_findings": "The police report indicates the fleet driver (Trans-Continental Logistics) was cited for an improper lane change (RCW 46.61.140), establishing 100% fault for the incident. A diagram of the scene is available, and Officer Miller was the responding officer."
+    },
+    "severity_classification": {
+      "vehicle_damage_score": {
+        "score": 9.0,
+        "tier": "Total Loss",
+        "reasoning": "The tractor-trailer jackknifed and is completely undrivable, indicating severe structural damage likely leading to a total loss for both the tractor and trailer. The hazardous material spill significantly increases the property damage estimate due to required specialized cleanup and environmental remediation, beyond just vehicle repair/replacement. Damage to cargo is also a major factor. The high score of 9.0 reflects the extensive physical damage, loss of use, and environmental impact."
+      },
+      "injury_score": {
+        "score": 4.0,
+        "tier": "Minor to Moderate Injuries",
+        "reasoning": "The primary injury reported is a neck injury to the other driver. While neck injuries can range in severity, without reports of EMS transport or hospitalization, it is assessed as minor to moderate. The estimated bodily injury reflects potential medical treatment, therapy, and pain and suffering for this type of injury. The score of 4.0 places it in the lower end of the moderate category due to the specific nature of the injury and lack of severe indicators."
+      },
+      "liability_score": {
+        "score": 8.5,
+        "category": "Clear Fault - Fleet Driver",
+        "reasoning": "The police report explicitly assigns fault to the fleet driver for an improper lane change, supported by a citation. This indicates 100% liability for the fleet. The presence of bodily injury to the other driver, coupled with the hazardous material spill, significantly increases the litigation risk to High, as both elements can lead to substantial claims and legal action. The score of 8.5 reflects this clear and high-exposure liability."
+      },
+      "coverage_score": {
+        "score": 9.5,
+        "status": "Active and Applicable",
+        "reasoning": "Assuming the policy is active, the vehicle is on policy, and the driver is authorized, coverage is fully applicable. The incident type (collision with hazmat spill) is covered by the assumed Collision, Bodily Injury Liability, Property Damage Liability, Cargo Liability, and importantly, Hazardous Material Coverage. This provides strong coverage for the multiple facets of this claim, resulting in a high coverage score of 9.5."
+      }
+    },
+    "reserve_estimate": {
+      "components": [
+        { "component": "Vehicle Damage Reserve", "amount": 275000, "explanation": "This covers the estimated cost of the total loss for the tractor and trailer, including salvage, disposal, and initial assessments of the hazmat site for vehicle-related contamination." },
+        { "component": "Bodily Injury Reserve", "amount": 40000, "explanation": "This amount is set aside to cover potential medical expenses, rehabilitation costs, lost wages, and pain and suffering for the other driver's reported neck injury." },
+        { "component": "Liability Defense Reserve", "amount": 75000, "explanation": "Due to the clear fault and high litigation risk, this reserve accounts for legal fees, court costs, and other expenses associated with defending against potential lawsuits from the injured party or other affected entities." },
+        { "component": "Cargo Damage Reserve", "amount": 100000, "explanation": "This estimates the cost to replace or remediate the damaged cargo involved in the spill, depending on the nature of the goods." },
+        { "component": "Other Costs Reserve", "amount": 200000, "explanation": "This substantial reserve primarily covers the significant costs associated with environmental cleanup, hazardous waste disposal, potential regulatory fines, and business interruption losses stemming from the hazmat incident." }
+      ],
+      "total_reserve": 690000
+    },
+    "handler_routing": {
+      "assigned_team": "Complex Claims / Environmental Unit",
+      "priority": "URGENT"
+    },
+    "follow_up_actions": [
+      {
+        "priority": "URGENT",
+        "due_date": "Immediate",
+        "assigned_to": "Complex Claims Supervisor",
+        "reason": "The overall CATASTROPHIC severity, high total reserve, and hazardous material spill necessitates immediate leadership awareness and oversight to ensure proper resource allocation and strategic planning."
+      },
+      {
+        "priority": "URGENT",
+        "due_date": "Immediate",
+        "assigned_to": "Environmental Unit Lead",
+        "reason": "The hazardous material spill requires specialized expertise for containment, cleanup, and environmental remediation. Engaging the crisis response team immediately is crucial to mitigate further environmental damage, public health risks, and regulatory impact."
+      },
+      {
+        "priority": "URGENT",
+        "due_date": "1 Business Day",
+        "assigned_to": "Compliance Officer / Environmental Unit",
+        "reason": "To avoid substantial fines and legal repercussions, it is critical to ensure that all local, state, and federal regulations pertaining to hazardous material spills and commercial vehicle incidents are identified, adhered to, and meticulously documented."
+      },
+      {
+        "priority": "URGENT",
+        "due_date": "1 Business Day",
+        "assigned_to": "Complex Claims Adjuster",
+        "reason": "Promptly contacting the injured third party (other driver) allows for an early assessment of their neck injury status, offers necessary support, and initiates the formal claims process, which can help manage expectations and potentially reduce litigation risk."
+      },
+      {
+        "priority": "HIGH",
+        "due_date": "2 Business Days",
+        "assigned_to": "Legal Liaison",
+        "reason": "Given the clear fault, reported bodily injury, and the complexity introduced by the hazardous material spill, the litigation risk is exceptionally high. Engaging defense counsel early is crucial to protect the company's legal interests and prepare for potential lawsuits."
+      },
+      {
+        "priority": "HIGH",
+        "due_date": "3 Business Days",
+        "assigned_to": "Field Appraiser / Environmental Unit",
+        "reason": "A thorough and independent assessment of the tractor-trailer damage (likely a total loss) and cargo damage is vital. Additionally, determining the full scope of hazardous material contamination is necessary for accurate reserve setting and planning the cleanup efforts."
+      },
+      {
+        "priority": "HIGH",
+        "due_date": "2 Business Days",
+        "assigned_to": "Complex Claims Supervisor",
+        "reason": "Due to the high-exposure nature of this CATASTROPHIC claim, regular and structured review meetings with an experienced supervisor are essential to discuss ongoing strategy, review reserve adequacy, and plan the next critical steps in claim resolution."
+      },
+      {
+        "priority": "HIGH",
+        "due_date": "2 Business Days",
+        "assigned_to": "Complex Claims Adjuster",
+        "reason": "Securing a detailed statement from the fleet driver, James Rodriguez, as soon as possible provides the driver's perspective on the incident, which is crucial for internal investigation and liability assessment."
+      },
+      {
+        "priority": "STANDARD",
+        "due_date": "5 Business Days",
+        "assigned_to": "Adjuster Assistant",
+        "reason": "The initial data collection was partial, missing specific vehicle details for the fleet truck and precise weather conditions at the time of the incident. Obtaining this missing information is necessary to complete the claim file and ensure all relevant data is available for a comprehensive review."
+      }
+    ],
+    "adjuster_tips": {
+      "tip_block": "> [!TIP]
+> **Key Insurance Terms:**
+> *   **FNOL (First Notice of Loss):** The initial report made by an insured to their insurance company following an event that may lead to an insurance claim.
+> *   **Subrogation:** The right for an insurer to pursue a third party that caused an insurance loss to the insured.
+> *   **Reserves:** Funds an insurance company sets aside to pay for expected future claims.
+> *   **Liability:** Legal responsibility for causing harm or damage to another person or property.
+> *   **Bodily Injury (BI):** Physical harm caused to a person. Bodily Injury Liability coverage pays for damages when the insured is at fault for injuring others.
+> *   **Property Damage (PD):** Physical harm to tangible property. Property Damage Liability coverage pays for damages when the insured is at fault for damaging another's property.
+> *   **Litigation Risk:** The potential for a claim to escalate into a lawsuit, increasing costs and complexity.
+> *   **Hazardous Material Coverage:** Specific insurance coverage designed to protect against liabilities and cleanup costs associated with spills or releases of hazardous materials during transport.",
+      "pro_tips": "**Pro-Tips for Handling This CATASTROPHIC Claim:**\n\n*   **Prioritize Hazmat First:** The hazardous material spill is the most time-sensitive and potentially costly aspect. Immediately coordinate with the Environmental Unit and regulatory bodies to ensure containment and cleanup protocols are in place. Document all communications and actions meticulously.\n*   **Early Legal Engagement:** Given the clear fault, bodily injury, and hazmat component, litigation is highly probable. Engage defense counsel at the earliest stage to advise on strategy, communication, and evidence preservation.\n*   **Thorough Documentation:** Maintain an extremely detailed file. This includes police reports, driver statements, photos/videos of the scene, hazmat manifests, cleanup receipts, medical records, and all communications. This will be critical for liability defense and subrogation efforts.\n*   **Manage Injured Party Expectations:** While the injury is currently \"minor to moderate,\" neck injuries can sometimes worsen or lead to extended treatment. Maintain empathetic but firm communication with the injured party, ensuring they receive necessary care while carefully managing expectations regarding settlement.\n*   **Reserve Review:** This total reserve is significant. Work closely with your supervisor and the Environmental Unit to regularly review and adjust reserves as more information becomes available regarding cleanup costs, property damage, and potential litigation expenses.\n*   **Public Relations Awareness:** A hazardous material spill can attract media attention. Be aware of the company's communication protocols and ensure all external statements are consistent and approved."
+    }
+  }
+}
